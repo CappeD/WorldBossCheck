@@ -1,9 +1,9 @@
 local function CheckWorldBossStatus(input)
-    local currentPhase = 2
+    local currentPhase = 4
 
     local _, _, _, interfaceVersion = GetBuildInfo()
-    if interfaceVersion >= 50503 then
-        currentPhase = 3
+    if interfaceVersion >= 50504 then
+        currentPhase = 5
     end
 
     local worldBosses = {
